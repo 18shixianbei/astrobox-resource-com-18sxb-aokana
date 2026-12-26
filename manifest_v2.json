@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "com.18sxb.aokana",
+    "restype": "quick_app",
+    "name": "苍之彼方的四重奏",
+    "description": "# 苍之彼方的四重奏 · 移植版 #\n\n> 「有了这个，你就可以飞到任何地方了。」\n> 「因为我们在同一片天空下啊。」\n\n🖥️ 横屏移植，本版本添加大量功能\n\n⌚ 适配小米手环 Pro 系列（含 8 Pro）\n\n💰 完全免费，保护你的钱包安全\n\n🎭 共通线完整移植（第 1～6 话）\n\n---\n\n**游戏介绍**\n\n青春、校园、飞行、美少女\n\n小时候，**晶**也把重要的东西交给女孩，约定只要向天空祈祷，他就会飞来帮她。多年后，反重力鞋普及的四岛市，他遇见转学生**仓科明日香**。曾放弃飞行的他，重新站上天空，也重新面对自己的梦想。\n\n**开发人员**\n\n 移植：@18sxb\n \n 引擎：@liuyuze61\n \n 使用ai：deepseek gemini helium\n \n---\n\n注：\n本移植为原作共通线（第 1～6 话），不含个人线结局。\n你大概需要5个小时完成全流程\n从下个版本开始，所有游戏将统一支持更新至最新版本引擎。\n正在计划适配跑道屏设备",
+    "preview": [
+      "media/1798262322175.webp",
+      "media/1798262378286.webp",
+      "media/1798262435101.png",
+      "media/1798262066113.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/1797696261241.webp",
+    "author": [
+      {
+        "name": "p_18sxb",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/FBS1aQHMOY",
+      "icon": "chat"
+    },
+    {
+      "title": "github",
+      "url": "https://github.com/18shixianbei/aokana-miband-release",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.18sxb.aokana.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.18sxb.aokana.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
